@@ -3,7 +3,6 @@ package org.money.resource;
 
 import java.util.UUID;
 
-import org.money.entity.Player;
 import org.money.service.LoginService;
 
 import jakarta.inject.Inject;

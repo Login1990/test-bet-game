@@ -2,7 +2,6 @@ package org.money.resource;
 
 import org.money.DTO.BetDTO;
 import org.money.DTO.BetRequestDTO;
-import org.money.enums.BetOptions;
 import org.money.service.PlayService;
 
 import jakarta.annotation.security.RolesAllowed;

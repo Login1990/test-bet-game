@@ -3,11 +3,6 @@ package org.money.service;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
-import jakarta.ws.rs.Consumes;
-import jakarta.ws.rs.POST;
-import jakarta.ws.rs.Path;
-import jakarta.ws.rs.core.MediaType;
-import jakarta.ws.rs.core.Response;
 
 import org.eclipse.microprofile.jwt.JsonWebToken;
 import org.money.DTO.BetDTO;
@@ -16,8 +11,6 @@ import org.money.entity.PlayerGame;
 import org.money.enums.BetOptions;
 import org.money.enums.BetResult;
 import org.money.repository.PlayerRepository;
-
-import io.smallrye.config.SmallRyeConfig;
 
 import java.time.Instant;
 import java.util.Random;
