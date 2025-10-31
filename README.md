@@ -3,7 +3,7 @@
 This is a Java backend application built with Quarkus implementinmg a simple "red/black" betting game.
 It provides endpoints for user authentification, placing bets and retriving leaderboard.
 
-## Mock up alert
+## WARNING
 
 Several features are not production-grade and not secure for testing purposes - this is however fixable and is rectified in #Installation
 
@@ -12,6 +12,8 @@ Here is an incomplete list:
 - Shared credentials
 - Shared keys
 - Arbitrary configuration
+
+Private and public keys are shared in this repository, so should be remade if used for non-testing purposes, guide for what could be found [here](https://quarkus.io/guides/security-jwt#generating-a-jwt)
 
 ## Table of contents
 - [Prerequisites](#prerequisites)
